@@ -14,44 +14,45 @@ That way the question above gets a measured answer instead of a feeling.
 ## Findings
 
 <!-- RESULTS:START -->
-*Updated after GW9. The AI staff started advising in GW4.*
+*Updated after GW10. The AI staff started advising in GW4.*
 
 ### 1. Did I do better when I used the AI's advice?
 
 ![Score out of 10, by whether I used the advice](results/score_by_advice.png)
 
 Weeks I relied on the team: **4.7/10** on average (2 weeks).  
-Weeks I went my own way: **5.8/10** (7 weeks, including GW1-3).  
+Weeks I went my own way: **5.9/10** (8 weeks, including GW1-3).  
 With this few weeks, one good or bad week moves an average a lot.
 
 ### 2. Does the advice beat doing nothing?
 
 ![Points gained against doing nothing](results/staff_vs_doing_nothing.png)
 
-Over GW4-9 the staff's recommended lineups scored **347** points against **278** for doing nothing (**+25%**).  
-My own choices, made after reading the advice, scored **356**.
+Over GW4-10 the staff's recommended lineups scored **414** points against **331** for doing nothing (**+25%**).  
+My own choices, made after reading the advice, scored **413**.
 
 ### 3. The league race
 
 ![Gap to each team](results/league_race.png)
 
 The goal is to beat three friends who play without AI.  
-Since the staff started: **Wei & Dudley** -17 → -53, **Nott'm Random Forest** -52 → -38, **Rookie mistakes** -55 → -29.  
+Since the staff started: **Wei & Dudley** -17 → -64, **Nott'm Random Forest** -52 → -28, **Rookie mistakes** -55 → -24.  
 Blue points mark the weeks a chip was played, because a chip can swing a week on its own.
 
 ### 4. Can the staff predict their own results?
 
 ![Predicted against real points](results/forecasts.png)
 
-The real score landed inside the staff's best-to-worst range in **1 of 1** weeks.
+The real score landed inside the staff's best-to-worst range in **2 of 2** weeks.
 
 ### 5. Do we reach the goals we set?
 
-So far we accomplished **2 of 2** of our total goals.
+So far we accomplished **2 of 4** of our total goals.
 
 | GW | Goal 1 | Met? | Goal 2 | Met? |
 |---|---|:-:|---|:-:|
 | 9 | Free Hit team beats the staff's team by 6+ points | ✅ | Gain 3+ points on Rookie mistakes and one other friend | ✅ |
+| 10 | Gain 2 or more points on each friend | ❌ | Use the free transfer to sell a weak player, no hit | ❌ |
 <!-- RESULTS:END -->
 
 ## How it works

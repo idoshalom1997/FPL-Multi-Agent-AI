@@ -1,2 +1,3 @@
 gw,predicted,actual,inside_range
 9,60,75,True
+10,60,67,True
