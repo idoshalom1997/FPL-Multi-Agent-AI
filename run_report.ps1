@@ -257,8 +257,12 @@ read the gap first, search hard, use the resources, and every specialist ends
 with a MISSING INFO line that you fetch in this run (or list at the foot of the
 mail for Ido). See "The standard" in CLAUDE.md.
 
-Produce TWO complete, legal lineup options: BALANCED (the staff's best
-team overall) and DIFFERENTIAL (the best team for the mini-league, built by the
+Produce TWO complete, legal lineup options that are NEVER the same team
+(Ido, 20 Nov 2026: "there is a reason there is 2"): BALANCED (the safer bet
+this gameweek and the staff consensus) and DIFFERENTIAL (the way to get an edge
+in the mini-league - it must take at least one real, deliberate risk against
+the rivals, e.g. another captain, a player none of them owns, another transfer
+or chip, with one line on what it gains and what it risks; built by the
 gap committee - data-scientist, opposition-analyst and historian - from
 season_plan.md; they have the FINAL SAY on it after consulting the rest of the
 staff, and it may take a hit or sacrifice this fixture if the plan says so).

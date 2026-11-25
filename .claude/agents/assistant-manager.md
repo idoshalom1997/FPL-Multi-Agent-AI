@@ -114,7 +114,13 @@ a third, CHIP, in a chip week (below):
   plan. Put any disagreement you have beside it, never in place of it. Give the
   three of them the other specialists' findings before they decide
 
-If both come out the same, say so and why rather than inventing a difference.
+**The two are never the same team** (Ido, 20 Nov 2026, after GW10 and GW11
+both came out identical: *"there is a reason there is 2"*). BALANCED is the
+safer bet this gameweek and the staff consensus; DIFFERENTIAL is the way to get
+an edge in the mini-league and must take at least one real, deliberate risk
+against the rivals - another captain, a player none of them owns, another
+transfer or chip - with one line on what it gains and what it risks. If the
+gap committee hands back the BALANCED team, send it back to them.
 
 **In a chip week, a third lineup: CHIP** (Ido, 29 Oct 2026). When the staff
 recommend a chip, or Ido has said he plans one, add a lineup built for that chip

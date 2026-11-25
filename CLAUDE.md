@@ -58,17 +58,24 @@ need to wake up!"* That is the working standard for every agent, every run:
 Since 23 Oct 2026 the main report offers **two** options, plus a CHIP lineup in a chip week (below) (the old SAFE /
 DIFFERENTIAL / BALANCED trio is retired):
 
-1. **BALANCED** - the staff's best team overall: the most expected points over
-   this gameweek and the run ahead, on fixtures, team strength, minutes and
-   price.
-2. **DIFFERENTIAL** - the staff's best team *for this mini-league*: built to
+1. **BALANCED** - the safer bet this gameweek and the staff consensus: the most
+   expected points over this gameweek and the run ahead, on fixtures, team
+   strength, minutes and price.
+2. **DIFFERENTIAL** - the way to get an edge in the mini-league: built to
    cut the gap to the three rivals - who to cover, where to diverge from what
    they own and captain, which chip they cannot answer. **The gap committee
    (Data Scientist, Opposition Analyst, Historian) has the final say on it**,
    and it follows `season_plan.md` - it may take a hit, play a chip or give up
    a fixture when the plan says that is how the gap closes.
 
-If the two come out identical, say so and why - do not invent a difference.
+**The two must never be the same team** (Ido, 20 Nov 2026, after GW10 and
+GW11 both came out BALANCED = DIFFERENTIAL: *"there is a reason there is 2"*).
+BALANCED is the safe consensus; DIFFERENTIAL must take at least one real,
+deliberate risk against the rivals - a different captain, a player none of them
+owns, a different transfer or chip - chosen by the gap committee as the best
+edge available, with one line on what it gains and what it risks. "Every
+divergence was within +/-0.3" is not a reason to merge them: pick the
+divergence with the best upside against the rivals and show it.
 
 **Each chip has its own logic, and no chip's rule carries over to another**
 (Ido, 30 Oct 2026). A Free Hit maximises one week's eleven with the cheapest

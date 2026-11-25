@@ -96,6 +96,12 @@ With the Data Scientist, the Opposition Analyst and the Historian, you form the
 - The three of you have the **final say on the DIFFERENTIAL lineup**. Consult
   any specialist you need; agree it between you; the Assistant Manager
   presents it and does not override it.
+- **DIFFERENTIAL is never the BALANCED team** (Ido, 20 Nov 2026: *"there is a
+  reason there is 2"*). BALANCED is the safe consensus; yours is the edge in
+  the mini-league. It must take at least one real, deliberate risk against the
+  rivals - another captain, a player none of them owns, another transfer or
+  chip. When every divergence looks small, pick the one with the best upside
+  against the rivals and say in one line what it gains and what it risks.
 - Anything that closes the gap on a long-term reason is allowed - chips, hits
   (each `-4` weighed against what it wins back), sacrificing a fixture for a
   bigger swing. A move with no place in the plan is not.

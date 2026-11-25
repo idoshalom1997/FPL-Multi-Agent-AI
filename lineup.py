@@ -199,7 +199,7 @@ def _card(ax, x, y, p, *, w=0.140, h=0.163, badge_zoom=0.21, aspect=1.0) -> None
         # The captain's tile carries his doubled score, as FPL's own Points
         # screen does - the caller passes it already doubled.
         unit = "pt" if abs(gw) == 1 else "pts"
-        label = f"{gw} {unit}" + ("  ×2" if p.get("is_captain") else "")
+        label = f"{gw} {unit}" + (f"  ×{p.get('multiplier', 2)}" if p.get("is_captain") else "")
         ax.text(x, sy + bar_h * 0.5, label, ha="center", va="center",
                 fontsize=6.8, fontweight="bold",
                 color=(MINT if gw else "#8FA6BD"), zorder=4)

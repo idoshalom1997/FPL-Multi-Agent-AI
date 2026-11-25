@@ -14,45 +14,46 @@ That way the question above gets a measured answer instead of a feeling.
 ## Findings
 
 <!-- RESULTS:START -->
-*Updated after GW10. The AI staff started advising in GW4.*
+*Updated after GW11. The AI staff started advising in GW4.*
 
 ### 1. Did I do better when I used the AI's advice?
 
 ![Score out of 10, by whether I used the advice](results/score_by_advice.png)
 
-Weeks I relied on the team: **4.7/10** on average (2 weeks).  
-Weeks I went my own way: **5.9/10** (8 weeks, including GW1-3).  
+Weeks I relied on the team: **4.8/10** on average (2 weeks).  
+Weeks I went my own way: **6.3/10** (9 weeks, including GW1-3).  
 With this few weeks, one good or bad week moves an average a lot.
 
 ### 2. Does the advice beat doing nothing?
 
 ![Points gained against doing nothing](results/staff_vs_doing_nothing.png)
 
-Over GW4-10 the staff's recommended lineups scored **414** points against **331** for doing nothing (**+25%**).  
-My own choices, made after reading the advice, scored **413**.
+Over GW4-11 the staff's recommended lineups scored **460** points against **379** for doing nothing (**+21%**).  
+My own choices, made after reading the advice, scored **459**.
 
 ### 3. The league race
 
 ![Gap to each team](results/league_race.png)
 
 The goal is to beat three friends who play without AI.  
-Since the staff started: **Wei & Dudley** -17 → -64, **Nott'm Random Forest** -52 → -28, **Rookie mistakes** -55 → -24.  
+Since the staff started: **Wei & Dudley** -17 → -52, **Rookie mistakes** -55 → -52, **Nott'm Random Forest** -52 → -7.  
 Blue points mark the weeks a chip was played, because a chip can swing a week on its own.
 
 ### 4. Can the staff predict their own results?
 
 ![Predicted against real points](results/forecasts.png)
 
-The real score landed inside the staff's best-to-worst range in **2 of 2** weeks.
+The real score landed inside the staff's best-to-worst range in **2 of 3** weeks.
 
 ### 5. Do we reach the goals we set?
 
-So far we accomplished **2 of 4** of our total goals.
+So far we accomplished **3 of 6** of our total goals.
 
 | GW | Goal 1 | Met? | Goal 2 | Met? |
 |---|---|:-:|---|:-:|
 | 9 | Free Hit team beats the staff's team by 6+ points | ✅ | Gain 3+ points on Rookie mistakes and one other friend | ✅ |
 | 10 | Gain 2 or more points on each friend | ❌ | Use the free transfer to sell a weak player, no hit | ❌ |
+| 11 | Gain 3 or more points on Wei & Dudley | ✅ | Sell the injured striker for free, no hit | ❌ |
 <!-- RESULTS:END -->
 
 ## How it works
@@ -92,7 +93,9 @@ It does the work and emails me the result.
 Each agent is one file in [`.claude/agents/`](.claude/agents/) that sets its role, the tools it may use and its model.  
 The orchestrator runs on Claude Fable and the specialists on Claude Opus.  
 Each meeting has five rounds: facts, analysis, build, challenge and a final call.  
-Each lineup has its own builder, and a chip lineup follows that chip's own logic.
+Each lineup has its own builder, and a chip lineup follows that chip's own logic.  
+BALANCED is the safer bet and the staff consensus, and DIFFERENTIAL is the way to get an edge in the mini-league.  
+The two are never the same team: DIFFERENTIAL must take at least one deliberate risk against the rivals, such as another captain or a player none of them owns.
 
 | Agent | How it does its job |
 |---|---|
