@@ -7,3 +7,5 @@ gw,goal,met,result
 11,"Sell the injured striker for free, no hit",False,"striker kept, 4-point hit taken"
 12,Gain 2 or more points on both Wei & Dudley and Rookie mistakes,False,lost 30 and 16
 12,"Sell the injured striker for free, no hit",False,"no transfer made, striker kept again"
+13,Gain 3 or more points on both Wei & Dudley and Rookie mistakes,True,gained 9 and 23
+13,"Use both free transfers, sell injured striker, no hit",True,"two moves, striker sold, no hit"

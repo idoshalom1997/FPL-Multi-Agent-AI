@@ -14,40 +14,40 @@ That way the question above gets a measured answer instead of a feeling.
 ## Findings
 
 <!-- RESULTS:START -->
-*Updated after GW12. The AI staff started advising in GW4.*
+*Updated after GW13. The AI staff started advising in GW4.*
 
 ### 1. Did I do better when I used the AI's advice?
 
 ![Score out of 10, by whether I used the advice](results/score_by_advice.png)
 
 Weeks I relied on the team: **4.8/10** on average (2 weeks).  
-Weeks I went my own way: **6.1/10** (10 weeks, including GW1-3).  
+Weeks I went my own way: **6.4/10** (11 weeks, including GW1-3).  
 With this few weeks, one good or bad week moves an average a lot.
 
 ### 2. Does the advice beat doing nothing?
 
 ![Points gained against doing nothing](results/staff_vs_doing_nothing.png)
 
-Over GW4-12 the staff's recommended lineups scored **524** points against **431** for doing nothing (**+22%**).  
-My own choices, made after reading the advice, scored **502**.
+Over GW4-13 the staff's recommended lineups scored **591** points against **470** for doing nothing (**+26%**).  
+My own choices, made after reading the advice, scored **575**.
 
 ### 3. The league race
 
 ![Gap to each team](results/league_race.png)
 
 The goal is to beat three friends who play without AI.  
-Since the staff started: **Wei & Dudley** -17 → -82, **Rookie mistakes** -55 → -68, **Nott'm Random Forest** -52 → +4.  
+Since the staff started: **Rookie mistakes** -55 → -100, **Wei & Dudley** -17 → -91, **Nott'm Random Forest** -52 → +9.  
 Blue points mark the weeks a chip was played, because a chip can swing a week on its own.
 
 ### 4. Can the staff predict their own results?
 
 ![Predicted against real points](results/forecasts.png)
 
-The real score landed inside the staff's best-to-worst range in **3 of 4** weeks.
+The real score landed inside the staff's best-to-worst range in **4 of 5** weeks.
 
 ### 5. Do we reach the goals we set?
 
-So far we accomplished **3 of 8** of our total goals.
+So far we accomplished **5 of 10** of our total goals.
 
 | GW | Goal 1 | Met? | Goal 2 | Met? |
 |---|---|:-:|---|:-:|
@@ -55,6 +55,7 @@ So far we accomplished **3 of 8** of our total goals.
 | 10 | Gain 2 or more points on each friend | ❌ | Use the free transfer to sell a weak player, no hit | ❌ |
 | 11 | Gain 3 or more points on Wei & Dudley | ✅ | Sell the injured striker for free, no hit | ❌ |
 | 12 | Gain 2 or more points on both Wei & Dudley and Rookie mistakes | ❌ | Sell the injured striker for free, no hit | ❌ |
+| 13 | Gain 3 or more points on both Wei & Dudley and Rookie mistakes | ✅ | Use both free transfers, sell injured striker, no hit | ✅ |
 <!-- RESULTS:END -->
 
 ## How it works
