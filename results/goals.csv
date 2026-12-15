@@ -11,3 +11,5 @@ gw,goal,met,result
 13,"Use both free transfers, sell injured striker, no hit",True,"two moves, striker sold, no hit"
 14,Gain 3 points on Wei & Dudley and 2 on Rookie mistakes,False,lost 19 and 51
 14,"Use the free transfer on the doubtful defender, keep the chip",False,"no transfer made, chip kept"
+15,Gain 8 points on both Wei & Dudley and Rookie mistakes,True,gained 22 and 44
+15,Use both free transfers and play the Triple Captain,False,"no transfer, chip not played"
